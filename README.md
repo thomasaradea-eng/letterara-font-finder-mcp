@@ -12,6 +12,8 @@ Ask your AI assistant for a font by describing the project and the look you want
 
 [![Letterara Font Finder MCP connector](https://glama.ai/mcp/connectors/com.letterarastudio/font-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.letterarastudio/font-finder)
 [![Stork check](https://mcp.stork.ai/badge/letterara-font-finder.svg)](https://www.stork.ai/mcp/letterara-font-finder)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thomasaradea-eng-letterara-font-finder-mcp-6688a67f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thomasaradea-eng-letterara-font-finder-mcp-6688a67f)
+
 
 ## Tools
 
