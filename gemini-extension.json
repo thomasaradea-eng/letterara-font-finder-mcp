@@ -1,0 +1,10 @@
+{
+  "name": "letterara-font-finder",
+  "version": "1.0.0",
+  "description": "Find original hand-drawn fonts from Letterara Studio for logos, branding, weddings and merch, with previews, licenses and prices.",
+  "mcpServers": {
+    "letterara-font-finder": {
+      "httpUrl": "https://letterarastudio.com/mcp"
+    }
+  }
+}

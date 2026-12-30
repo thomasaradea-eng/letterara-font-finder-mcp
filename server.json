@@ -1,0 +1,14 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.letterarastudio/font-finder",
+    "title": "Letterara Font Finder",
+    "description": "Find original fonts from Letterara Studio by style or use, with license details and links.",
+    "version": "1.0.0",
+    "websiteUrl": "https://letterarastudio.com/",
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://letterarastudio.com/mcp"
+        }
+    ]
+}
